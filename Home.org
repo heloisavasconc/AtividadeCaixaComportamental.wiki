@@ -1,0 +1,22 @@
+* Atividade Caixa Comportamental
+
+*** Caixas comportamentais
+
+Caixas comportamentais são utilizadas por pesquisadores e possuem aparatos como alavancas, luzes de sinalização e barras, por exemplo, afim de medir e registrar quantitativamente o nível de aprendizado de um animal em relação a um determinado parâmetro.
+
+*** Linguagem de programação utilizada
+
+O algorítimo está sendo desenvolvido neste trabalho através da linguagem de programação *Python* será utilizado em uma Caixa Comportamental específica para primatas do tipo "Sagui" (ou "Soinho"), sendo importante para o pesquisador discriminar o status do animal em relação a sua habituação a caixa, a distância que ele percorre de uma barra, a quantidade de vezes que ele tocar a barra e se o primata consegue discriminar tipos específicos de sons. 
+
+*** Desenvolvedores:
+
+. Iago Henrique @IagoMaker
+
+. Maria Heloísa @HeloisaVasconc
+
+. Mirella Cunha Lira @mimicl10
+
+. Vitor Leandro @vitor-leandro-cunha-23
+
+*** Sobre a atividade:
+Este trabalho faz parte da disciplina "Fundamentos de Programação e Engenharia de Software" para os alunos do Mestrado em Neuroengenharia do Instituto Internacional de Neurociências Edmond e Lilly Safra (IIN-ELS). Desse maneira, é possível integrar os conhecimentos da disciplina em prol de melhorias no desempenho dos testes comportamentais.
